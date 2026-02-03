@@ -1,0 +1,59 @@
+h2{
+    font-family: Verdana;
+    font-style: italic;
+    color: chocolate;
+}
+
+
+h1{
+    text-align: right;
+}
+
+span{
+    color:rgb(193, 115, 36);
+}
+
+.dog{
+    border:2px solid black;
+    border-radius: 15px;
+    
+    padding: 15px;
+    width: 225px;
+}
+
+.dog img {
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+
+.cat{
+    border:2px solid black;
+    border-radius: 15px;
+    width: 225px;
+    padding: 15px;
+}
+
+.cat img {
+    height: 200px;
+    width: 200px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+#box{ 
+    display: flex;
+}
+
+#pets{
+    display: flex;
+    justify-content:space-evenly;
+}
+
+@media (max-width:375px) {
+    #pets{
+        flex-wrap: wrap;
+    }
+}

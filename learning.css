@@ -1,0 +1,50 @@
+#mainTopic{
+    color: blue;
+}
+*{
+    text-align: center;
+}
+h1,
+h3,
+h5{
+    font-family: georgia;
+}
+.mypara{
+ color:white ; 
+ background-color: cornflowerblue;
+}
+div button{
+    background-color: purple;
+    color: azure;
+}
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+p:nth-of-type(2n+1){
+    color:yellow;
+}
+h1::first-letter{
+    color: red;
+}
+input[type="checkbox"]:checked{
+    accent-color: darkgreen;
+}
+div{
+    width:700px;
+    height: 100px;
+    background-color: chartreuse;
+    border: 5px dashed black;
+    border-right-color: chocolate;
+    border-top-right-radius: 50px;
+    padding-bottom: 50px;
+    padding-top: 20px;
+    margin-left:20px;
+}
+button{
+    background-color:rgb(140, 17, 177);
+    border: 4px solid black;
+    border-radius: 20px;
+    padding: 8px;
+}
+

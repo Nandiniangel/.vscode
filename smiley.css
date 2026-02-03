@@ -1,0 +1,42 @@
+.outermost {
+    border-radius: 50%;
+    background-color: yellow;
+    height: 200px;
+    width: 200px;
+}
+
+.lefteye {
+    background-color: black;
+    height: 30px;
+    width: 30px;
+    margin-bottom: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    left: 120px;
+
+}
+
+.righteye {
+    background-color: black;
+    height: 30px;
+    width: 30px;
+    margin-bottom: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    left: 50px;
+
+}
+.smile {
+    background-color: rgba(252, 3, 3, 0.845);
+    height: 30px;
+    width: 100px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    position:  absolute;
+    top: 120px;
+    left: 50px;
+}

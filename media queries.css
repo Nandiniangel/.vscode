@@ -1,0 +1,56 @@
+#main{
+    background-color: rgb(9, 255, 0);
+    border: 2px solid black;
+    color: chocolate;
+    text-align: center;
+    font-size: 72px;
+}
+
+
+@media (max-width:300px) {
+    #inone{
+        display: block;
+        background-color: aqua;
+    }
+}
+
+@media (min-width:300px) and (max-width:500px) {
+    #intwo{
+        display: block;
+        background-color: blueviolet;
+        color: black;
+    }
+    #infour{
+        background-color: crimson;
+        color: black;
+    }
+}
+
+@media (max-width:900px) and (min-width:800px){
+    #inthree{
+    display: block;
+    background-color: rgb(255, 0, 0);
+    color: black;
+    }
+}
+
+@media (orientation:landscape) {
+    #inone{
+        color: white;
+        background-color: red;
+    }
+
+    #intwo{
+        color: black;
+        background-color: yellowgreen;
+    }
+    #inthree{
+    display: block;
+    background-color: rgb(64, 0, 255);
+    color: rgba(0, 0, 0, 0.982);
+    }#infour{
+        background-color: maroon;
+        color: rgb(250, 230, 230);
+    }
+
+}

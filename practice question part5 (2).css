@@ -1,0 +1,19 @@
+#out{
+    height: 50px;
+    width: 900px;
+    border: 2px solid aqua;
+    border-radius: 9px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    background-color: rgb(240, 147, 178);
+    align-content: center;
+}
+
+#out div{
+    height: 50px;
+    width: 80px;
+    font-size: 24px;
+    margin-left: 5px;
+    line-height: 50px;
+}

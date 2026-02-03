@@ -1,0 +1,28 @@
+div {
+    background-color: rgb(253, 127, 255);
+    border: 4px solid black;
+    margin: 50px;
+    height: 200px;
+    width: 200px;
+}
+h1{
+    width: 50%;
+}
+#i{
+    margin: 50px;
+    font-size: 20px;
+}
+#d{
+    margin: 10%;
+    height: 50%;
+    width: 50%;
+    background-color: chartreuse;
+    font-size: 2em;
+}
+button{
+    font-size: 20px;
+    margin: 0.5em;
+    padding: 0.5em;
+     color: rgb(16, 16, 207);
+     background-color: blanchedalmond;
+}

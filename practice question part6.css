@@ -1,0 +1,136 @@
+.load{
+    border-top-color: chartreuse;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 16px solid #f3f3f3;
+    animation: spin 1s linear infinite, colorChange 1s reverse infinite;
+}
+
+@keyframes spin{
+0%{
+ /*Set rotation to 0 degrees */
+   transform: rotate(0deg) ;
+}
+
+100%{ 
+ /*Set rotation to 360 degrees */
+   transform: rotate(360deg) ;
+}
+}
+
+@keyframes colorChange {
+    
+    0% {
+        border-top:16px solid rgb(247, 8, 160);
+    }
+
+    25% {
+        border-top:16px solid rgb(91, 6, 121);
+    }
+
+    50% {
+        border-top:16px solid teal;
+    }
+
+    75% {
+        border-top:16px solid rgb(0, 255, 0);
+    }
+
+    100% {
+        border-top:16px solid rgb(4, 245, 229); 
+    }
+}
+
+#box{
+    display: grid;
+    height: 100vh;
+    background-color: rgb(245, 236, 236);
+    color: black;
+    grid-gap: 10px;
+    grid-template-columns: repeat(12,1fr);
+    grid-template-rows: repeat(12,1fr);
+}
+
+
+.boxone{
+    grid-column: 1/span 12;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+.boxtwo{
+    grid-column: 1/span 3;
+    grid-row: 2/span 10;
+    background-color:pink;
+    border: 2px solid black;
+}
+ 
+.boxthree{
+    grid-column: 4 / span 6;
+    grid-row: 2 / span 1;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+.boxfour{
+    grid-row: 3 / span 9;
+    grid-column: 4 / span 6;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+.boxfive{
+    grid-column: 10 /span 3;
+    grid-row: 2/span 10;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+.boxsix{
+    grid-row: 12/span 1;
+    grid-column: 1/span 12;
+    background-color: pink;
+    border: 2px solid black;
+}
+
+@media (max-width:720px) {
+.boxone{
+    background-color: rgb(184, 24, 50);
+}
+.boxtwo{
+    grid-column: 1/span 3;
+    grid-row: 3/span 9;
+    background-color:rgb(207, 28, 58);
+    border: 2px solid rgb(8, 0, 0);
+}
+ 
+.boxthree{
+    grid-column: 1 / span 12;
+    grid-row: 2 / span 1;
+    background-color: rgb(218, 15, 49);
+    border: 2px solid black;
+}
+
+.boxfour{
+    grid-row: 3 / span 9;
+    grid-column: 4 / span 9;
+    background-color: rgb(202, 26, 55);
+    border: 2px solid black;
+}
+
+.boxfive{
+    grid-column: 1 /span 3;
+    grid-row: 12/span 1;
+    background-color: rgb(198, 25, 54);
+    border: 2px solid black;
+}
+
+.boxsix{
+    grid-row: 12/span 1;
+    grid-column: 4/span 9;
+    background-color: rgb(201, 28, 57);
+    border: 2px solid black;
+}
+    
+}

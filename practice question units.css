@@ -1,0 +1,38 @@
+#div1{
+    height: 150px;
+    width: 300px;
+    background-color: rgb(243, 89, 6);
+    border: 5px black dotted;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    margin-left: 2em;
+    padding: 1em; /*space around box is padding*/
+    transition:margin-top 2s ease-in 1s;
+    transform: rotate(15deg); /*transform rotate*/
+    box-shadow: 4px 6px 8px black;
+}
+#div2{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(248, 7, 48, 0.2); /*a is opacity here */
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+    opacity: 0.5;
+    transition-duration: 1s;
+    transition-delay: 0.5s;
+    transform: scale(0.5); /*transform scale*/
+    
+}
+
+#div2:hover{
+    background-color: blueviolet;
+    border-radius: 15%;
+}
+#div1:hover{
+    background-color: rgb(42, 250, 10);
+    border-radius: 25%;
+    margin-top: 50px;
+}
+
+
